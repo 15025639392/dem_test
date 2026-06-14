@@ -1,0 +1,20 @@
+{
+  "bounds": [
+    106.498,
+    29.608,
+    106.518,
+    29.625
+  ],
+  "generator_command": "mago-3d-terrainer",
+  "layer_json": "data/tiles/fabdem-quantized-mesh/layer.json",
+  "max_zoom": 12,
+  "min_zoom": 0,
+  "pipeline": "source-vrt-to-quantized-mesh-terrain",
+  "projection": "EPSG:4326",
+  "scheme": "tms",
+  "source_manifest": "data/metadata/fabdem_download_manifest.json",
+  "terrain_files": 343,
+  "tiles_dir": "data/tiles/fabdem-quantized-mesh",
+  "updated_at": "2026-06-09T19:38:57+00:00",
+  "vrt": "data/processed/fabdem/fabdem.vrt"
+}

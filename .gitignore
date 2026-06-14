@@ -1,0 +1,12 @@
+data/raw/
+data/cache/
+data/processed/
+data/tiles/
+data/metadata/*.log
+data/metadata/*.pid
+tools/*.jar
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.pid

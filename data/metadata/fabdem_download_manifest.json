@@ -1,0 +1,496 @@
+{
+  "archives": {
+    "N10E070-N20E080_FABDEM_V1-2.zip": {
+      "bounds": [
+        70.0,
+        10.0,
+        80.0,
+        20.0
+      ],
+      "completed_at": "2026-05-03T02:15:04+00:00",
+      "downloaded": 1331304762,
+      "path": "data/raw/fabdem/zips/N10E070-N20E080_FABDEM_V1-2.zip",
+      "size": 1331304762,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E070-N20E080_FABDEM_V1-2.zip"
+    },
+    "N10E080-N20E090_FABDEM_V1-2.zip": {
+      "bounds": [
+        80.0,
+        10.0,
+        90.0,
+        20.0
+      ],
+      "completed_at": "2026-05-02T19:57:21+00:00",
+      "downloaded": 365250229,
+      "path": "data/raw/fabdem/zips/N10E080-N20E090_FABDEM_V1-2.zip",
+      "size": 365250229,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E080-N20E090_FABDEM_V1-2.zip"
+    },
+    "N10E090-N20E100_FABDEM_V1-2.zip": {
+      "bounds": [
+        90.0,
+        10.0,
+        100.0,
+        20.0
+      ],
+      "completed_at": "2026-05-02T20:19:47+00:00",
+      "downloaded": 843373741,
+      "path": "data/raw/fabdem/zips/N10E090-N20E100_FABDEM_V1-2.zip",
+      "size": 843373741,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E090-N20E100_FABDEM_V1-2.zip"
+    },
+    "N10E100-N20E110_FABDEM_V1-2.zip": {
+      "bounds": [
+        100.0,
+        10.0,
+        110.0,
+        20.0
+      ],
+      "completed_at": "2026-05-02T20:57:47+00:00",
+      "downloaded": 1720557989,
+      "path": "data/raw/fabdem/zips/N10E100-N20E110_FABDEM_V1-2.zip",
+      "size": 1720557989,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E100-N20E110_FABDEM_V1-2.zip"
+    },
+    "N10E110-N20E120_FABDEM_V1-2.zip": {
+      "bounds": [
+        110.0,
+        10.0,
+        120.0,
+        20.0
+      ],
+      "completed_at": "2026-05-03T01:40:04+00:00",
+      "downloaded": 46524212,
+      "path": "data/raw/fabdem/zips/N10E110-N20E120_FABDEM_V1-2.zip",
+      "size": 46524212,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E110-N20E120_FABDEM_V1-2.zip"
+    },
+    "N10E120-N20E130_FABDEM_V1-2.zip": {
+      "bounds": [
+        120.0,
+        10.0,
+        130.0,
+        20.0
+      ],
+      "completed_at": "2026-05-02T20:04:17+00:00",
+      "downloaded": 407081055,
+      "path": "data/raw/fabdem/zips/N10E120-N20E130_FABDEM_V1-2.zip",
+      "size": 407081055,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E120-N20E130_FABDEM_V1-2.zip"
+    },
+    "N10E130-N20E140_FABDEM_V1-2.zip": {
+      "bounds": [
+        130.0,
+        10.0,
+        140.0,
+        20.0
+      ],
+      "completed_at": "2026-05-02T19:45:21+00:00",
+      "downloaded": 77202,
+      "path": "data/raw/fabdem/zips/N10E130-N20E140_FABDEM_V1-2.zip",
+      "size": 77202,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E130-N20E140_FABDEM_V1-2.zip"
+    },
+    "N20E070-N30E080_FABDEM_V1-2.zip": {
+      "bounds": [
+        70.0,
+        20.0,
+        80.0,
+        30.0
+      ],
+      "completed_at": "2026-05-03T06:07:59+00:00",
+      "downloaded": 1878878515,
+      "path": "data/raw/fabdem/zips/N20E070-N30E080_FABDEM_V1-2.zip",
+      "size": 1878878515,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E070-N30E080_FABDEM_V1-2.zip"
+    },
+    "N20E080-N30E090_FABDEM_V1-2.zip": {
+      "bounds": [
+        80.0,
+        20.0,
+        90.0,
+        30.0
+      ],
+      "completed_at": "2026-05-03T03:20:45+00:00",
+      "downloaded": 2133727046,
+      "path": "data/raw/fabdem/zips/N20E080-N30E090_FABDEM_V1-2.zip",
+      "size": 2133727046,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E080-N30E090_FABDEM_V1-2.zip"
+    },
+    "N20E090-N30E100_FABDEM_V1-2.zip": {
+      "bounds": [
+        90.0,
+        20.0,
+        100.0,
+        30.0
+      ],
+      "completed_at": "2026-05-02T21:00:23+00:00",
+      "downloaded": 2621336213,
+      "path": "data/raw/fabdem/zips/N20E090-N30E100_FABDEM_V1-2.zip",
+      "size": 2621336213,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E090-N30E100_FABDEM_V1-2.zip"
+    },
+    "N20E100-N30E110_FABDEM_V1-2.zip": {
+      "bounds": [
+        100.0,
+        20.0,
+        110.0,
+        30.0
+      ],
+      "completed_at": "2026-05-02T21:03:13+00:00",
+      "downloaded": 2859088810,
+      "path": "data/raw/fabdem/zips/N20E100-N30E110_FABDEM_V1-2.zip",
+      "size": 2859088810,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E100-N30E110_FABDEM_V1-2.zip"
+    },
+    "N20E110-N30E120_FABDEM_V1-2.zip": {
+      "bounds": [
+        110.0,
+        20.0,
+        120.0,
+        30.0
+      ],
+      "completed_at": "2026-05-02T20:51:48+00:00",
+      "downloaded": 2042720540,
+      "path": "data/raw/fabdem/zips/N20E110-N30E120_FABDEM_V1-2.zip",
+      "size": 2042720540,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E110-N30E120_FABDEM_V1-2.zip"
+    },
+    "N20E120-N30E130_FABDEM_V1-2.zip": {
+      "bounds": [
+        120.0,
+        20.0,
+        130.0,
+        30.0
+      ],
+      "completed_at": "2026-05-02T20:25:09+00:00",
+      "downloaded": 224796168,
+      "path": "data/raw/fabdem/zips/N20E120-N30E130_FABDEM_V1-2.zip",
+      "size": 224796168,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E120-N30E130_FABDEM_V1-2.zip"
+    },
+    "N20E130-N30E140_FABDEM_V1-2.zip": {
+      "bounds": [
+        130.0,
+        20.0,
+        140.0,
+        30.0
+      ],
+      "completed_at": "2026-05-02T20:25:12+00:00",
+      "downloaded": 483480,
+      "path": "data/raw/fabdem/zips/N20E130-N30E140_FABDEM_V1-2.zip",
+      "size": 483480,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N20E130-N30E140_FABDEM_V1-2.zip"
+    },
+    "N30E070-N40E080_FABDEM_V1-2.zip": {
+      "bounds": [
+        70.0,
+        30.0,
+        80.0,
+        40.0
+      ],
+      "completed_at": "2026-05-02T21:21:54+00:00",
+      "downloaded": 2542043254,
+      "path": "data/raw/fabdem/zips/N30E070-N40E080_FABDEM_V1-2.zip",
+      "size": 2542043254,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E070-N40E080_FABDEM_V1-2.zip"
+    },
+    "N30E080-N40E090_FABDEM_V1-2.zip": {
+      "bounds": [
+        80.0,
+        30.0,
+        90.0,
+        40.0
+      ],
+      "completed_at": "2026-05-03T04:15:44+00:00",
+      "downloaded": 2275125433,
+      "path": "data/raw/fabdem/zips/N30E080-N40E090_FABDEM_V1-2.zip",
+      "size": 2275125433,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E080-N40E090_FABDEM_V1-2.zip"
+    },
+    "N30E090-N40E100_FABDEM_V1-2.zip": {
+      "bounds": [
+        90.0,
+        30.0,
+        100.0,
+        40.0
+      ],
+      "completed_at": "2026-05-02T21:51:47+00:00",
+      "downloaded": 2411473139,
+      "path": "data/raw/fabdem/zips/N30E090-N40E100_FABDEM_V1-2.zip",
+      "size": 2411473139,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E090-N40E100_FABDEM_V1-2.zip"
+    },
+    "N30E100-N40E110_FABDEM_V1-2.zip": {
+      "bounds": [
+        100.0,
+        30.0,
+        110.0,
+        40.0
+      ],
+      "completed_at": "2026-05-03T00:56:11+00:00",
+      "downloaded": 2692425722,
+      "path": "data/raw/fabdem/zips/N30E100-N40E110_FABDEM_V1-2.zip",
+      "size": 2692425722,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E100-N40E110_FABDEM_V1-2.zip"
+    },
+    "N30E110-N40E120_FABDEM_V1-2.zip": {
+      "bounds": [
+        110.0,
+        30.0,
+        120.0,
+        40.0
+      ],
+      "completed_at": "2026-05-02T21:50:57+00:00",
+      "downloaded": 2131498361,
+      "path": "data/raw/fabdem/zips/N30E110-N40E120_FABDEM_V1-2.zip",
+      "size": 2131498361,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E110-N40E120_FABDEM_V1-2.zip"
+    },
+    "N30E120-N40E130_FABDEM_V1-2.zip": {
+      "bounds": [
+        120.0,
+        30.0,
+        130.0,
+        40.0
+      ],
+      "completed_at": "2026-05-02T21:36:08+00:00",
+      "downloaded": 641627921,
+      "path": "data/raw/fabdem/zips/N30E120-N40E130_FABDEM_V1-2.zip",
+      "size": 641627921,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E120-N40E130_FABDEM_V1-2.zip"
+    },
+    "N30E130-N40E140_FABDEM_V1-2.zip": {
+      "bounds": [
+        130.0,
+        30.0,
+        140.0,
+        40.0
+      ],
+      "completed_at": "2026-05-02T21:49:13+00:00",
+      "downloaded": 630605454,
+      "path": "data/raw/fabdem/zips/N30E130-N40E140_FABDEM_V1-2.zip",
+      "size": 630605454,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N30E130-N40E140_FABDEM_V1-2.zip"
+    },
+    "N40E070-N50E080_FABDEM_V1-2.zip": {
+      "bounds": [
+        70.0,
+        40.0,
+        80.0,
+        50.0
+      ],
+      "completed_at": "2026-05-02T22:22:48+00:00",
+      "downloaded": 2075830148,
+      "path": "data/raw/fabdem/zips/N40E070-N50E080_FABDEM_V1-2.zip",
+      "size": 2075830148,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E070-N50E080_FABDEM_V1-2.zip"
+    },
+    "N40E080-N50E090_FABDEM_V1-2.zip": {
+      "bounds": [
+        80.0,
+        40.0,
+        90.0,
+        50.0
+      ],
+      "completed_at": "2026-05-03T05:08:02+00:00",
+      "downloaded": 2217729698,
+      "path": "data/raw/fabdem/zips/N40E080-N50E090_FABDEM_V1-2.zip",
+      "size": 2217729698,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E080-N50E090_FABDEM_V1-2.zip"
+    },
+    "N40E090-N50E100_FABDEM_V1-2.zip": {
+      "bounds": [
+        90.0,
+        40.0,
+        100.0,
+        50.0
+      ],
+      "completed_at": "2026-05-02T22:39:36+00:00",
+      "downloaded": 2170498364,
+      "path": "data/raw/fabdem/zips/N40E090-N50E100_FABDEM_V1-2.zip",
+      "size": 2170498364,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E090-N50E100_FABDEM_V1-2.zip"
+    },
+    "N40E100-N50E110_FABDEM_V1-2.zip": {
+      "bounds": [
+        100.0,
+        40.0,
+        110.0,
+        50.0
+      ],
+      "completed_at": "2026-05-03T00:04:31+00:00",
+      "downloaded": 2156358871,
+      "path": "data/raw/fabdem/zips/N40E100-N50E110_FABDEM_V1-2.zip",
+      "size": 2156358871,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E100-N50E110_FABDEM_V1-2.zip"
+    },
+    "N40E110-N50E120_FABDEM_V1-2.zip": {
+      "bounds": [
+        110.0,
+        40.0,
+        120.0,
+        50.0
+      ],
+      "completed_at": "2026-05-02T23:11:52+00:00",
+      "downloaded": 2143830437,
+      "path": "data/raw/fabdem/zips/N40E110-N50E120_FABDEM_V1-2.zip",
+      "size": 2143830437,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E110-N50E120_FABDEM_V1-2.zip"
+    },
+    "N40E120-N50E130_FABDEM_V1-2.zip": {
+      "bounds": [
+        120.0,
+        40.0,
+        130.0,
+        50.0
+      ],
+      "completed_at": "2026-05-03T01:02:05+00:00",
+      "downloaded": 2215882416,
+      "path": "data/raw/fabdem/zips/N40E120-N50E130_FABDEM_V1-2.zip",
+      "size": 2215882416,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E120-N50E130_FABDEM_V1-2.zip"
+    },
+    "N40E130-N50E140_FABDEM_V1-2.zip": {
+      "bounds": [
+        130.0,
+        40.0,
+        140.0,
+        50.0
+      ],
+      "completed_at": "2026-05-02T23:14:16+00:00",
+      "downloaded": 1323497292,
+      "path": "data/raw/fabdem/zips/N40E130-N50E140_FABDEM_V1-2.zip",
+      "size": 1323497292,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N40E130-N50E140_FABDEM_V1-2.zip"
+    },
+    "N50E070-N60E080_FABDEM_V1-2.zip": {
+      "bounds": [
+        70.0,
+        50.0,
+        80.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T00:56:57+00:00",
+      "downloaded": 1371323139,
+      "path": "data/raw/fabdem/zips/N50E070-N60E080_FABDEM_V1-2.zip",
+      "size": 1371323139,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E070-N60E080_FABDEM_V1-2.zip"
+    },
+    "N50E080-N60E090_FABDEM_V1-2.zip": {
+      "bounds": [
+        80.0,
+        50.0,
+        90.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T00:47:11+00:00",
+      "downloaded": 1972299835,
+      "path": "data/raw/fabdem/zips/N50E080-N60E090_FABDEM_V1-2.zip",
+      "size": 1972299835,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E080-N60E090_FABDEM_V1-2.zip"
+    },
+    "N50E090-N60E100_FABDEM_V1-2.zip": {
+      "bounds": [
+        90.0,
+        50.0,
+        100.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T01:11:45+00:00",
+      "downloaded": 2393152081,
+      "path": "data/raw/fabdem/zips/N50E090-N60E100_FABDEM_V1-2.zip",
+      "size": 2393152081,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E090-N60E100_FABDEM_V1-2.zip"
+    },
+    "N50E100-N60E110_FABDEM_V1-2.zip": {
+      "bounds": [
+        100.0,
+        50.0,
+        110.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T00:10:27+00:00",
+      "downloaded": 2288516485,
+      "path": "data/raw/fabdem/zips/N50E100-N60E110_FABDEM_V1-2.zip",
+      "size": 2288516485,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E100-N60E110_FABDEM_V1-2.zip"
+    },
+    "N50E110-N60E120_FABDEM_V1-2.zip": {
+      "bounds": [
+        110.0,
+        50.0,
+        120.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T00:15:53+00:00",
+      "downloaded": 2485935694,
+      "path": "data/raw/fabdem/zips/N50E110-N60E120_FABDEM_V1-2.zip",
+      "size": 2485935694,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E110-N60E120_FABDEM_V1-2.zip"
+    },
+    "N50E120-N60E130_FABDEM_V1-2.zip": {
+      "bounds": [
+        120.0,
+        50.0,
+        130.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T00:58:38+00:00",
+      "downloaded": 2405170427,
+      "path": "data/raw/fabdem/zips/N50E120-N60E130_FABDEM_V1-2.zip",
+      "size": 2405170427,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E120-N60E130_FABDEM_V1-2.zip"
+    },
+    "N50E130-N60E140_FABDEM_V1-2.zip": {
+      "bounds": [
+        130.0,
+        50.0,
+        140.0,
+        60.0
+      ],
+      "completed_at": "2026-05-03T01:04:14+00:00",
+      "downloaded": 2265949809,
+      "path": "data/raw/fabdem/zips/N50E130-N60E140_FABDEM_V1-2.zip",
+      "size": 2265949809,
+      "status": "complete",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N50E130-N60E140_FABDEM_V1-2.zip"
+    }
+  },
+  "source": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/",
+  "updated_at": "2026-05-03T06:07:59+00:00"
+}

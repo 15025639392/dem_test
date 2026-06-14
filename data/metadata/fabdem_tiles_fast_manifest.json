@@ -1,0 +1,25 @@
+{
+  "bounds": [
+    73.0,
+    18.0,
+    135.5,
+    53.6
+  ],
+  "cache_block_tiles": 16,
+  "cache_blocks": 2034,
+  "cache_dir": "data/cache/fabdem-3857-cog",
+  "fill_nodata": true,
+  "fill_nodata_distance": 128,
+  "fill_nodata_interpolation": "nearest",
+  "logical_tile_size": 512,
+  "max_zoom": 12,
+  "min_zoom": 0,
+  "pipeline": "source-vrt-to-webmercator-float32-cog-cache-to-terrain-rgb-png",
+  "smooth_iterations": 0,
+  "source_manifest": "data/metadata/fabdem_download_manifest.json",
+  "stitch_seams": true,
+  "tile_size": 514,
+  "tilejson": "data/tiles/fabdem-raster-dem/tilejson.json",
+  "tiles": 492240,
+  "tiles_dir": "data/tiles/fabdem-raster-dem"
+}
